@@ -1,0 +1,28 @@
+# Environments & Secrets
+.env
+.env.local
+backend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+backend/.venv/
+.pytest_cache/
+
+# Node / Expo
+node_modules/
+frontend/node_modules/
+frontend/.expo/
+frontend/dist/
+frontend/web-build/
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Note: backend/data/hackshelf.db is intentionally tracked as the seeded prototype library
+# Remove the line below if you want to ignore database updates locally.
+# backend/data/hackshelf.db

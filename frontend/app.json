@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "HackShelf",
+    "slug": "hackshelf",
+    "scheme": "hackshelf",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#FBF8F2",
+    "splash": {
+      "backgroundColor": "#FBF8F2"
+    },
+    "android": {
+      "package": "com.hackshelf.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#1F4E3D"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "name": "HackShelf — Winning Hackathon Case Studies",
+      "backgroundColor": "#FBF8F2"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}
